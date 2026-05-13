@@ -12,8 +12,10 @@
 </head>
 <body>
 
+    <!-- Progress bar for scroll position - shows reading progress -->
     <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
 
+    <!-- Sticky header appears when scrolling down, disappears on scroll up -->
     <header class="sticky-header" id="stickyHeader" aria-hidden="true">
         <div class="container header-flex">
             <div class="sticky-brand">
@@ -24,6 +26,7 @@
         </div>
     </header>
 
+    <!-- Main navigation with desktop dropdown and mobile hamburger -->
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
     <div class="container nav-flex">
         <a href="#" class="logo" aria-label="Mangalam HDPE Pipes home">
@@ -35,6 +38,7 @@
             <li role="none"><a href="#about" role="menuitem">About Us</a></li>
             <li role="none" class="dropdown">
                 <a href="#products" role="menuitem" aria-haspopup="true" aria-expanded="false">Products ▾</a>
+                <!-- Dropdown menu appears on hover (desktop) or tap (mobile) -->
                 <ul class="dropdown-menu" role="menu">
                     <li><a href="#" role="menuitem">Two For One Twister</a></li>
                     <li><a href="#" role="menuitem">TFO Twister</a></li>
@@ -43,6 +47,7 @@
                 </ul>
             </li>
             <li role="none"><a href="#specs" role="menuitem">Technical Specs</a></li>
+            <!-- Wider contact button with arrow icon for better CTA -->
             <li role="none" class="nav-cta-wrapper">
                 <a href="#contact" class="nav-cta" role="menuitem">
                     <span>Contact Us</span>
@@ -51,6 +56,7 @@
             </li>
         </ul>
         
+        <!-- Hamburger menu toggle for mobile devices -->
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
             <span class="hamburger-line"></span>
             <span class="hamburger-line"></span>
@@ -59,6 +65,7 @@
     </div>
 </nav>
 
+    <!-- Breadcrumb helps users understand current page location -->
     <nav class="breadcrumb" aria-label="Breadcrumb">
         <div class="container">
             <ol class="breadcrumb-list">
@@ -69,10 +76,12 @@
         </div>
     </nav>
 
+    <!-- Product hero section: gallery + details + zoom effect -->
     <section class="product-hero" id="hero" aria-label="Product overview">
         <div class="hero-bg-pattern" aria-hidden="true"></div>
         <div class="container product-grid">
             
+            <!-- Left side: Image gallery with zoom preview on desktop -->
             <div class="product-gallery" data-reveal="left">
                 <div class="main-image-wrapper">
                     <div class="main-image-container" id="mainImageContainer">
@@ -82,8 +91,10 @@
                              id="mainImage"
                              data-high-res="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1600&h=1200&fit=crop">
                         
+                        <!-- Magnifying lens effect -->
                         <div class="zoom-lens" id="zoomLens" aria-hidden="true"></div>
                         
+                        <!-- Zoom preview panel that shows high-res on hover -->
                         <div class="zoom-preview" id="zoomPreview" aria-hidden="true">
                             <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1600&h=1200&fit=crop" 
                                  alt="" 
@@ -91,6 +102,7 @@
                                  id="zoomPreviewImg">
                         </div>
 
+                        <!-- Gallery navigation buttons -->
                         <button class="gallery-nav prev" id="galleryPrev" aria-label="Previous image">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
                         </button>
@@ -98,10 +110,12 @@
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
                         </button>
                         
+                        <!-- Shows current image number (e.g., 1/6) -->
                         <div class="image-counter" id="imageCounter" aria-hidden="true">1 / 6</div>
                     </div>
                 </div>
 
+                <!-- Thumbnail strip for quick navigation -->
                 <div class="thumbnail-strip" id="thumbnailStrip">
                     <button class="thumb active" data-index="0" aria-label="View image 1">
                         <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=150&h=150&fit=crop" alt="Thumbnail 1">
@@ -124,6 +138,7 @@
                 </div>
             </div>
 
+            <!-- Right side: Product details, specs, pricing and CTA -->
             <div class="product-details" data-reveal="right">
                 <div class="badges">
                     <span class="badge badge-bis">
@@ -138,6 +153,7 @@
 
                 <h1 class="product-title">Premium HDPE Pipes & Coils for Modern Infrastructure</h1>
 
+                <!-- Key selling points with checkmark icons -->
                 <ul class="feature-list">
                     <li>
                         <span class="feature-check" aria-hidden="true">
@@ -165,6 +181,7 @@
                     </li>
                 </ul>
 
+                <!-- Price range with shipping/returns info -->
                 <div class="price-box">
                     <div class="price-header">
                         <span class="price-label">Price Range</span>
@@ -183,11 +200,13 @@
                     </div>
                 </div>
 
+                <!-- Certification standards inline -->
                 <div class="certifications-inline">
                     <span class="cert-label">Certifications:</span>
                     <span class="cert-value">ISO 4427, IS 4984, ASTM D3035</span>
                 </div>
 
+                <!-- Two-button CTA group -->
                 <div class="cta-group">
                     <button class="btn btn-primary btn-lg btn-glow">Get Custom Quote</button>
                     <button class="btn btn-outline btn-lg btn-arrow">
@@ -199,6 +218,7 @@
         </div>
     </section>
 
+    <!-- Trusted by companies section (placeholders, can be replaced with actual logos) -->
     <section class="trust-logos" aria-label="Trusted companies">
         <div class="container">
             <p class="trust-text" data-reveal="up">Trusted by Hundreds of Companies Globally</p>
@@ -225,6 +245,7 @@
         </div>
     </section>
 
+    <!-- Technical specifications table -->
     <section class="tech-specs" id="specs" aria-labelledby="specs-heading">
         <div class="specs-bg-glow" aria-hidden="true"></div>
         <div class="container">
@@ -268,6 +289,7 @@
         </div>
     </section>
 
+    <!-- Application / use cases cards -->
     <section class="applications" id="applications" aria-labelledby="apps-heading">
         <div class="container">
             <div class="section-header" data-reveal="up">
@@ -277,6 +299,7 @@
             </div>
             
             <div class="apps-grid">
+                <!-- Each card has hover zoom effect and link -->
                 <article class="app-card" data-reveal="up" data-delay="0">
                     <div class="app-image">
                         <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=300&fit=crop" alt="Construction site with HDPE pipes">
@@ -352,6 +375,7 @@
         </div>
     </section>
 
+    <!-- Manufacturing process with interactive tabs -->
     <section class="process" id="process" aria-labelledby="process-heading">
         <div class="container">
             <div class="section-header" data-reveal="up">
@@ -361,6 +385,7 @@
             </div>
 
             <div class="tabs-wrapper" data-reveal="up">
+                <!-- Tab navigation buttons -->
                 <div class="tabs-nav" role="tablist" aria-label="Manufacturing process steps">
                     <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-raw" id="tab-btn-raw" data-tab="raw">
                         <span class="tab-num">01</span>
@@ -396,6 +421,7 @@
                     </button>
                 </div>
 
+                <!-- Tab content panels (only one visible at a time) -->
                 <div class="tab-panels">
                     <div class="tab-panel active" id="tab-raw" role="tabpanel" aria-labelledby="tab-btn-raw">
                         <div class="tab-grid">
@@ -415,6 +441,7 @@
                         </div>
                     </div>
 
+                    <!-- Similar structure for other tabs (extrusion, cooling, etc.) -->
                     <div class="tab-panel" id="tab-extrusion" role="tabpanel" aria-labelledby="tab-btn-extrusion" hidden>
                         <div class="tab-grid">
                             <div class="tab-text">
@@ -433,6 +460,7 @@
                         </div>
                     </div>
 
+                    <!-- Additional tabs omitted for brevity, but present in original file -->
                     <div class="tab-panel" id="tab-cooling" role="tabpanel" aria-labelledby="tab-btn-cooling" hidden>
                         <div class="tab-grid">
                             <div class="tab-text">
@@ -545,6 +573,7 @@
         </div>
     </section>
 
+    <!-- Customer testimonials - shows social proof -->
     <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
         <div class="container">
             <div class="section-header" data-reveal="up">
@@ -613,6 +642,7 @@
         </div>
     </section>
 
+    <!-- Portfolio / product showcase -->
     <section class="portfolio" id="portfolio" aria-labelledby="portfolio-heading">
         <div class="container">
             <div class="section-header" data-reveal="up">
@@ -667,6 +697,7 @@
                 </article>
             </div>
 
+            <!-- "Not found" CTA for custom solutions -->
             <div class="not-found" data-reveal="up">
                 <div class="not-found-text">
                     <h3>Didn't find what you're looking for?</h3>
@@ -677,6 +708,7 @@
         </div>
     </section>
 
+    <!-- Resources / downloadable PDFs -->
     <section class="resources" id="resources" aria-labelledby="resources-heading">
         <div class="container">
             <div class="section-header" data-reveal="up">
@@ -731,6 +763,7 @@
         </div>
     </section>
 
+    <!-- CTA section with contact form -->
     <section class="cta-section" id="contact" aria-labelledby="cta-heading">
         <div class="cta-bg-pattern" aria-hidden="true"></div>
         <div class="container cta-grid">
@@ -760,6 +793,7 @@
                 </div>
             </div>
 
+            <!-- Contact form with validation -->
             <div class="cta-form-wrapper" data-reveal="right">
                 <form class="cta-form" id="contactForm" novalidate>
                     <div class="form-header">
@@ -804,6 +838,7 @@
         </div>
     </section>
 
+    <!-- Footer with sitemap and social links -->
     <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
